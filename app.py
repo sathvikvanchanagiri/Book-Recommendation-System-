@@ -155,7 +155,7 @@ def load_file(filename):
         return pd.DataFrame()
 
 
-books = load_file("Books.csv")
+books = load_file("Books.csv.gz")
 
 model_files = {
     "Popularity-Based": "Popularity_Recommendations.xls",
